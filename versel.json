@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/router.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    { "src": "/tracks-v1a1/(.*)", "dest": "/api/router.js" },
+    { "src": "/track-v1a1/(.*)", "dest": "/api/router.js" },
+    { "src": "/(.*)", "dest": "/api/router.js" }
+  ]
+}
